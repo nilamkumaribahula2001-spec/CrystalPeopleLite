@@ -58,7 +58,6 @@ Do not invent employee information.
 });
 
 const PORT = process.env.PORT || 3001;
-
-app.listen(PORT, () => {
-  console.log(`AI server running on http://localhost:${PORT}`);
+app.listen(PORT, "0.0.0.0", () => {
+  console.log(`AI server running on port ${PORT}`);
 });
