@@ -139,7 +139,7 @@ async function generateAIInsights() {
       throw new Error('No check-in data available. Please submit a check-in first.')
     }
 
-    const response = await fetch('http://localhost:3001/api/ai-insights', {
+    const response = await fetch('https://crystalpeoplelite.onrender.com/api/ai-insights', {
       method: 'POST',
       headers: {
         'Content-Type': 'application/json'
